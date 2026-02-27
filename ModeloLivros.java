@@ -1,15 +1,25 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://www.netbeans.org/ns/project/1">
-    <type>org.netbeans.modules.java.j2seproject</type>
-    <configuration>
-        <data xmlns="http://www.netbeans.org/ns/j2se-project/3">
-            <name>exercicioAula</name>
-            <source-roots>
-                <root id="src.dir"/>
-            </source-roots>
-            <test-roots>
-                <root id="test.src.dir"/>
-            </test-roots>
-        </data>
-    </configuration>
-</project>
+package exercicioaula;
+
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+
+/**
+ *
+ * @author Admin
+ */
+public class ModeloLivros {
+    public int livrosVendidos (int t, int v) {
+        return t-v;
+    }
+    public int reporEstoque (int reestoque, int v, int t) {
+        return t-v+reestoque;
+    }
+    public double DiaPagamento (double caixa) {
+        return caixa/3;
+    }
+    public int DiaPromoçao (int LeveDoisPagueUm, int v,int t) {
+        return (v-t)*LeveDoisPagueUm;
+    } 
+}
